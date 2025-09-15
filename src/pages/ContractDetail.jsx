@@ -12,7 +12,7 @@ function ContractDetail() {
         return <div className="p-6 text-red-500">Contract not found!</div>
     }
   return (
-<div className="overflow-x-auto max-h-[500px] p-2">
+<div className="overflow-x-auto  p-2">
   
   <div className="flex flex-col md:flex-row md:items-center md:justify-between gap-3">
     <div className="w-full md:w-30">
