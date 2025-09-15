@@ -1,12 +1,62 @@
-# React + Vite
+📑 ContractPro
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+ContractPro is a React + Tailwind based contract management dashboard. It helps users browse, search, and filter contracts, view detailed insights, and simulate contract uploads with a responsive UI.
 
-Currently, two official plugins are available:
+🚀 Setup Instructions
+1. Clone the repository
+git clone https://github.com/your-username/contractpro.git
+cd contractpro
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+2. Install dependencies
+npm install
+# or
+yarn install
 
-## Expanding the ESLint configuration
+3. Run the development server
+npm start
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+
+App runs at: http://localhost:3000
+
+4. Build for production
+npm run build
+
+🛠️ Tech Stack
+
+React → Component-based UI framework
+
+React Router → Dynamic routing (contract detail pages)
+
+Tailwind CSS → Utility-first CSS for responsive design
+
+Lucide Icons → Modern icons for navigation
+
+Local JSON → Mock contract data (no backend required)
+
+React State (useState, useEffect) → Manage sidebar, modals, uploads, and filters
+
+✨ Features
+
+📂 Contracts Dashboard – List of contracts with filtering & searching
+
+🔍 Dynamic Detail Pages – View clauses, insights, and evidence per contract
+
+📤 Upload Modal – Drag & drop or browse, simulate file upload with progress
+
+📱 Responsive Sidebar – Hamburger menu on mobile
+
+👤 User Profile Dropdown – Show username & logout option
+
+⚡ Local Mock Data – Works without a backend
+
+📌 Assumptions Made
+
+Mock Data Only – No backend; contracts are loaded from /public/contractDetail.json.
+
+Simulated Uploads – File uploads are faked using setTimeout to show progress.
+
+Authentication Skipped – User state is local only, no real login/signup flow.
+
+Mobile-First UI – Sidebar collapses into a hamburger for smaller screens.
+
+Simple Data Model – Contracts include id, name, status, risk, clauses, insights, and evidence.
