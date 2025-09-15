@@ -1,0 +1,62 @@
+[
+  {
+    "id": "c1",
+    "name": "MSA 2025",
+    "parties": "Microsoft & ABC Corp",
+    "start": "2023-01-01",
+    "expiry": "2025-12-31",
+    "status": "Active",
+    "risk": "Medium",
+    "clauses": [
+      { "title": "Termination", "summary": "90 days notice period.", "confidence": 0.82 },
+      { "title": "Liability Cap", "summary": "12 months’ fees limit.", "confidence": 0.87 }
+    ],
+    "insights": [
+      { "risk": "High", "message": "Liability cap excludes data breach costs." },
+      { "risk": "Medium", "message": "Renewal auto-renews unless cancelled 60 days before expiry." }
+    ],
+    "evidence": [
+      { "source": "Section 12.2", "snippet": "Total liability limited to 12 months’ fees.", "relevance": 0.91 }
+    ]
+  },
+  {
+    "id": "c2",
+    "name": "Cloud Services Agreement",
+    "parties": "Amazon Web Services & XYZ Ltd",
+    "start": "2024-02-15",
+    "expiry": "2026-02-14",
+    "status": "Renewal Due",
+    "risk": "High",
+    "clauses": [
+      { "title": "Data Protection", "summary": "Customer responsible for encryption.", "confidence": 0.89 },
+      { "title": "Service Credits", "summary": "Limited to 10% of monthly fees.", "confidence": 0.8 }
+    ],
+    "insights": [
+      { "risk": "High", "message": "No clear liability for data loss events." },
+      { "risk": "Medium", "message": "Uptime guarantee only 95%, below industry standard." }
+    ],
+    "evidence": [
+      { "source": "Section 5.1", "snippet": "AWS shall not be liable for any indirect damages.", "relevance": 0.88 }
+    ]
+  },
+  {
+    "id": "c3",
+    "name": "Outsourcing Agreement",
+    "parties": "Infosys & Global Finance Inc",
+    "start": "2022-09-01",
+    "expiry": "2025-09-01",
+    "status": "Expired",
+    "risk": "Low",
+    "clauses": [
+      { "title": "Confidentiality", "summary": "Binding for 3 years post-termination.", "confidence": 0.9 },
+      { "title": "Governing Law", "summary": "Agreement governed by English law.", "confidence": 0.86 }
+    ],
+    "insights": [
+      { "risk": "Low", "message": "Standard confidentiality obligations in line with industry norms." },
+      { "risk": "Medium", "message": "Arbitration clause may increase dispute resolution costs." }
+    ],
+    "evidence": [
+      { "source": "Section 8.3", "snippet": "Confidentiality obligations survive for 3 years after termination.", "relevance": 0.92 }
+    ]
+  }
+]
